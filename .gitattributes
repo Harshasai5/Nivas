@@ -1,0 +1,4 @@
+uploads/* linguist-vendored
+sql/* linguist-vendored
+*.css linguist-detectable
+*.php linguist-detectable
